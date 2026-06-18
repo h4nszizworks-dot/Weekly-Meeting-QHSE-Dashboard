@@ -2,6 +2,22 @@
 <html>
 <head>
 
+<script>
+
+const url = 'https://script.google.com/macros/s/AKfycbwQNahkjLORLlXipBf3wo_iPpGT2_l-3hd0KqocbPacscqYOQ7MhSZDbESRV5X9BqBUow/exec';
+
+fetch(url)
+
+.then(response => response.json())
+
+.then(data => {
+
+console.log(data);
+
+});
+
+</script>
+
 <meta charset="UTF-8">
 
 <title>PT Taka Geodrill Indonesia - Weekly QHSSE Dashboard</title>
