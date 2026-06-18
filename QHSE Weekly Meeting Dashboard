@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>PT Taka Geodrill Indonesia - Weekly QHSSE Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f3f5f7;
+margin:20px;
+}
+
+.header{
+background:#0d3b66;
+color:white;
+padding:20px;
+border-radius:15px;
+}
+
+h1,h2,h3{
+margin:0;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+.number{
+font-size:32px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.red{
+border-left:8px solid #d62828;
+}
+
+.green{
+border-left:8px solid #2a9d8f;
+}
+
+.blue{
+border-left:8px solid #457b9d;
+}
+
+.orange{
+border-left:8px solid #f77f00;
+}
+
+.section{
+margin-top:30px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th{
+background:#0d3b66;
+color:white;
+padding:10px;
+}
+
+td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+.progress{
+background:#ddd;
+height:20px;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:100%;
+background:#2a9d8f;
+width:75%;
+}
+
+.footer{
+margin-top:20px;
+text-align:right;
+font-size:12px;
+color:gray;
+}
+
+@media(max-width:1000px){
+
+.container{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>PT TAKA GEODRILL INDONESIA</h1>
+
+<h2>WEEKLY QHSSE PERFORMANCE DASHBOARD</h2>
+
+<h3>Week 25 | 15 - 21 June 2026</h3>
+
+</div>
+
+
+<!-- KPI TOP -->
+
+<div class="container">
+
+<div class="card red">
+TRIR
+<div class="number">0.00</div>
+</div>
+
+<div class="card red">
+Near Miss
+<div class="number">2</div>
+</div>
+
+<div class="card green">
+SOCA Performance
+<div class="number">15</div>
+</div>
+
+<div class="card green">
+HSE Training
+<div class="number">3</div>
+</div>
+
+<div class="card blue">
+Employees
+<div class="number">52</div>
+</div>
+
+<div class="card blue">
+YTD Man Hours
+<div class="number">152,450</div>
+</div>
+
+<div class="card orange">
+Management Visit
+<div class="number">1</div>
+</div>
+
+<div class="card orange">
+Emergency Drill
+<div class="number">1</div>
+</div>
+
+</div>
+
+
+<!-- LAGGING INDICATOR -->
+
+<div class="section">
+
+<h2>🔴 LAGGING INDICATOR</h2>
+
+<table>
+
+<tr>
+<th>Indicator</th>
+<th>Result</th>
+</tr>
+
+<tr>
+<td>Fatality</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>LTI Case</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Actual Loss Days</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>LTIFR</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Restricted Work Days Case</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Restricted Work Days</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Medical Treatment Case</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Vehicle Accident</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>First Aid Case</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>Near Miss / Near Hit</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>Environmental Accident</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Material Loss / Damage</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Fire Accident</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Security & Social Case</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Occupational Disease</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>Number of Employees</td>
+<td>52</td>
+</tr>
+
+<tr>
+<td>Man Hours Office 2026</td>
+<td>25,200</td>
+</tr>
+
+<tr>
+<td>Man Hours Vessel 2026</td>
+<td>127,250</td>
+</tr>
+
+<tr>
+<td>Total Man Hours YTD 2026</td>
+<td>152,450</td>
+</tr>
+
+<tr>
+<td>Total Man Hours Since 2020</td>
+<td>1,875,450</td>
+</tr>
+
+</table>
+
+</div>
+
+
+
+<!-- LEADING INDICATOR -->
+
+<div class="section">
+
+<h2>🟢 LEADING INDICATOR</h2>
+
+<table>
+
+<tr>
+<th>Indicator</th>
+<th>Performance</th>
+<th>Follow Up</th>
+</tr>
+
+<tr>
+<td>SOCA</td>
+<td>15</td>
+<td>13</td>
+</tr>
+
+<tr>
+<td>QHSSE Inspection</td>
+<td>4</td>
+<td>4</td>
+</tr>
+
+<tr>
+<td>QHSSE Meeting</td>
+<td>2</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>Management Visit</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>Internal Audit</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>Emergency Drill</td>
+<td>1</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>Incident Investigation</td>
+<td>2</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>HSE Training</td>
+<td>3</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>HSE Campaign</td>
+<td>4</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>Medical Check Up</td>
+<td>5</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>Drug & Alcohol Test</td>
+<td>8</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>Management Review</td>
+<td>1</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>Vehicle</td>
+<td>5</td>
+<td>8,500 km</td>
+</tr>
+
+</table>
+
+</div>
+
+
+
+<!-- FOLLOW UP -->
+
+<div class="section">
+
+<h2>📈 Corrective Action Completion</h2>
+
+<p>75%</p>
+
+<div class="progress">
+
+<div class="progress-bar"></div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+PT Taka Geodrill Indonesia | Weekly QHSSE Meeting Dashboard
+
+</div>
+
+</body>
+</html>
